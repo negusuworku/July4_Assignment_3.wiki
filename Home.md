@@ -1,1 +1,1 @@
-Welcome to the July4_Assignment_3 wiki!
+Empowering communities to fight infectious disease outbreaks — together.
