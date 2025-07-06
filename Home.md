@@ -1,1 +1,1 @@
-### &Copy; 2025 All Rights are reserved
+2025 All Rights are reserved
