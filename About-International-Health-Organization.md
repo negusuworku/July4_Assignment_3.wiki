@@ -1,0 +1,3 @@
+International Health Organization (IHO) is an open-source digital health platform developed to support the early detection, monitoring, and management of infectious disease outbreaks like COVID-19. By leveraging real-time symptom tracking, case reporting, and exposure notifications, IHO health workers, communities, and policymakers to respond quickly and effectively to emerging health threats.
+
+Designed with accessibility and data privacy in mind, IHO provides an easy-to-use interface for users to report symptoms, receive guidance, and stay informed, while enabling researchers and authorities to analyze anonymized data and coordinate targeted interventions.
