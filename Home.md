@@ -1,1 +1,1 @@
-2025 All Rights are reserved
+International Health Organization  is an open-source digital health platform designed to assist communities, researchers, and health authorities in early detection, rapid response, and real-time data monitoring during infectious disease outbreaks like COVID-19. Built with accessibility and scalability in mind, International Health Organization enables tracking of symptoms, case reporting, exposure alerts, and public health guidance — all from a user-friendly dashboard or mobile device.
