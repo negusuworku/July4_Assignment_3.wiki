@@ -1,1 +1,1 @@
-Empowering communities to fight infectious disease outbreaks — together.
+### &Copy; 2025 All Rights are reserved
