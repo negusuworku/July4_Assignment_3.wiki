@@ -1,1 +1,2 @@
-Licenses
+This project is licensed under the Apache 2.0 License — allowing for broad use, even in commercial applications, while protecting contributors and encouraging transparency.
+See the [LICENSE](https://github.com/negusuworku/July4_Assignment_3/wiki/Licenses/_edit#) file for full legal terms.
