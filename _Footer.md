@@ -1,1 +1,1 @@
-All rights are reserved, 2025
+&copy; 2025 Negusu Worku Gebrmichael
